@@ -1,0 +1,7 @@
+httpx>=0.25
+pandas>=2.0
+tabulate>=0.9
+matplotlib>=3.7
+fastapi>=0.100
+uvicorn>=0.23
+pytest>=7

@@ -1,0 +1,18 @@
+{
+  "base_url": "http://127.0.0.1:8002/v1",
+  "model": "mock",
+  "api_key": "EMPTY",
+  "concurrency": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "input_tokens": 1500,
+  "output_tokens": 64,
+  "duration": 12.0,
+  "max_requests": 10000,
+  "shared_prefix": false,
+  "label": "mock: 16 slots",
+  "out": "examples/mock_16slots"
+}
